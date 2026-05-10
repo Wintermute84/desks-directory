@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+:root {
+  background-color: black;
+  color: white;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.open {
+  width: 200px;
+}
+
+.drawer-text {
+  opacity: 0;
+  white-space: nowrap;
+  transition: 0.2s;
+  display: none;
+  font-family: "Inter";
+  font-size: medium;
+  transition: all ease-in-out 0.3s;
+  cursor: pointer;
+}
+
+/* visible when open */
+.drawer.open .drawer-text {
+  opacity: 1;
+  display: block;
+}
+
+/* width */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+/* track */
+::-webkit-scrollbar-track {
+  background: #0b0b0d;
+}
+
+/* thumb */
+::-webkit-scrollbar-thumb {
+  background: #3b3b3b;
+  border-radius: 9999px;
+  border: 2px solid #0b0b0d;
+}
+
+/* thumb hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #5a5a5a;
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #3b3b3b #0b0b0d;
+}

@@ -2,8 +2,320 @@
 <html>
   <head>
     <title>Desks Directory</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./styles/output.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
   </head>
-  <body>
-    <h1>Will be announced soon!!!!!!</h1>
+  <body class="min-h-screen bg-black text-white flex flex-col pt-25">
+    <header class="border-b-2 min-h-25 h-fit border-[#FFFFFF] flex items-center justify-between fixed inset-x-0 top-0 z-999">
+      <div class="w-[25px] h-[25px] bg-[#9E9B9B] border-3 rounded-sm border-[#FFFEFE] ml-3"></div>
+      <div class="flex gap-3 mr-3">
+        <a href="#getting-started" class="w-fit cursor-pointer">Docs</a>
+        <a href="#about" class="w-fit cursor-pointer">About</a>
+        <a aria-label="GitHub repository" target="_blank" href="https://github.com/Wintermute84/final-year-project"><svg viewBox="0 0 20 20" class="size-5 fill-white/40 dark:fill-gray-400"><path d="M10 0C4.475 0 0 4.475 0 10a9.994 9.994 0 006.838 9.488c.5.087.687-.213.687-.476 0-.237-.013-1.024-.013-1.862-2.512.463-3.162-.612-3.362-1.175-.113-.287-.6-1.175-1.025-1.412-.35-.188-.85-.65-.013-.663.788-.013 1.35.725 1.538 1.025.9 1.512 2.337 1.087 2.912.825.088-.65.35-1.088.638-1.338-2.225-.25-4.55-1.112-4.55-4.937 0-1.088.387-1.987 1.025-2.688-.1-.25-.45-1.274.1-2.65 0 0 .837-.262 2.75 1.026a9.28 9.28 0 012.5-.338c.85 0 1.7.112 2.5.337 1.912-1.3 2.75-1.024 2.75-1.024.55 1.375.2 2.4.1 2.65.637.7 1.025 1.587 1.025 2.687 0 3.838-2.337 4.688-4.562 4.938.362.312.675.912.675 1.85 0 1.337-.013 2.412-.013 2.75 0 .262.188.574.688.474A10.016 10.016 0 0020 10c0-5.525-4.475-10-10-10z"></path></svg></a>
+      </div>
+    </header>
+      <main class="flex-1 flex overflow-hidden">
+        <div class="bg-[#000000] drawer pr-1 border-r border-r-[#959393] h-full">
+          <div class="flex items-center justify-center w-full mt-1">
+            <img src="./assets/hamburger-icon.png" alt="hamburger-icon" class="drawer-button cursor-pointer">
+          </div>
+          <a href="#getting-started" class="drawer-text p-1 m-2 rounded-md hover:bg-[#565353]">Getting Started</a>
+          <a href="#installation" class="drawer-text p-1 m-2 rounded-md hover:bg-[#565353]">Installation</a>
+          <a href="#upload-data" class="drawer-text p-1 m-2 rounded-md hover:bg-[#565353]">Uploading Data</a>
+          <a href="#student" class="drawer-text p-1 m-2 rounded-md hover:bg-[#565353]">Student Data</a>
+          <a href="#course" class="drawer-text p-1 m-2 rounded-md hover:bg-[#565353]">Course Data</a>
+          <a href="#exam" class="drawer-text p-1 m-2 rounded-md hover:bg-[#565353]">Exam Data</a>
+          <a href="#faculty" class="drawer-text p-1 m-2 rounded-md hover:bg-[#565353]">Faculty Data</a>
+          <a href="#room" class="drawer-text p-1 m-2 rounded-md hover:bg-[#565353]">Room Data</a>
+          <a href="#seating" class="drawer-text p-1 m-2 rounded-md hover:bg-[#565353]">Seating Generation</a>
+          <a href="#reports" class="drawer-text p-1 m-2 rounded-md hover:bg-[#565353]">Export Reports</a>
+          <a href="#invigilation" class="drawer-text p-1 m-2 rounded-md hover:bg-[#565353]">Faculty Invigilation</a>
+
+        </div>
+        <section class="p-2 bg-[#0b0b0d] w-full mt-3 overflow-y-auto">
+          <div class="flex flex-col gap-3 w-[90%]">
+            <p class="text-[#f0f0f0] text-sm font-['Poppins'] tracking-widest">INSTALLATION</p>
+            <h2 class="text-2xl" id="getting-started">Getting Started</h2>
+            <p class="text-[#ded4d4]">The Desks application allows you to generate flexible and accurate seating arrangements for both university and internal examinations while also providing the means for effective faculty invigilation. The installation guide below will help you setup Desks in the intended manner.
+            </p>
+            <div class="w-fit h-fit p-4 bg-[#131313] rounded-xl border">
+              <p class="text-[#f0f0f0] text-md font-['Poppins'] tracking-widest">Requirements</p>
+              <div class="text-sm flex flex-col gap-2 mt-5 ml-2">
+                <a class="cursor-pointer" href="https://laragon.org/" target="_blank">Laragon (or any PHP development environment)</a>
+                <a class="cursor-pointer" href="https://nodejs.org/en/download" target="_blank">Node.js</a>
+                <a class="cursor-pointer" href="https://www.python.org/downloads/" target="_blank">Python</a>
+                <a class="cursor-pointer" href="https://wkhtmltopdf.org/downloads.html" target="_blank">Wkhtmltopdf</a>
+              </div>
+            </div>
+          </div>
+          <div class="flex flex-col gap-3 w-[90%] mt-10" id="installation">
+            <p class="text-[#f0f0f0] text-md font-['Poppins'] font-bold">Installation</p>
+            <div class="w-fit h-fit p-2 bg-[#131313] rounded-xl border">
+              <ol class="list-decimal m-8 text-wrap">
+                <li>Download or clone the <span class="text-blue-400 cursor-pointer"><a href="https://github.com/Wintermute84/final-year-project" target="_blank">github repository</span></a>.</li>
+                  <li>Copy and paste the exam allocation folder to the www folder inside the laragon installation folder/root directory (usually C:\laragon\www).</li>
+                  <li>Inside the exam allocation folder, install all the required dependencies by typing in <span class="text-green-400">npm install</span> and <span class="text-green-400">pip install -r requirements.txt</span> inside a cmd prompt.</li>
+                  <li>Open laragon and click on the MySql and apache options.</li>
+                  <li>Click on the databse button.</li>
+                  <li>In the file tab on the database window, click on the load SQL option. Load the schema.sql file in the exam allocation folder.</li>
+                  <li>Open any browser and in the address bar, type in <span class="text-blue-400">http://localhost/exam_allocation/</span></a>.</li>
+                  <li>Log in using the credentials <span class="text-gray-400">admin</span> for username and <span class="text-gray-400">admin@mits</span> for the password.</li>
+              </ol>
+            </div>
+          </div>
+
+          <p class="text-[#f0f0f0] text-sm font-['Poppins'] tracking-widest mt-10" id="upload-data">UPLOADING DATA</p>
+            <p class="text-[#ded4d4]">The Desks application requires a lot of data like student, exam timetables. This module will help you understand the caveats regarding the format and ways to upload the required data.</p>
+            <p class="text-[#ded4d4]">Each data to be uploaded has to be in <span class="font-light">.csv</span> format. Each section below details the how's and why's of each data to be uploaded.</p>
+          <div class="flex flex-col gap-3 w-[90%] mt-6" id="student">
+            <h2 class="text-2xl">A Beginners Guide for Student Data.</h2>
+
+           <div class="flex flex-col gap-3 w-full">
+            <p class="text-[#ded4d4]">We require student data for each branch. Student data can be uploaded by clicking on the <span class="text-blue-400">Upload CSV button</span> on the students tab.</p>
+            <p class="text-[#ded4d4]">A mock csv file containing all the different headers required can be received by clicking on the <span class="text-blue-400">Mock Format</span> button.</p>
+            <p class="text-[#ded4d4]">Each student can have upto 3 electives and a minor subject. If the student has not enrolled in any elective or minor subjects leave the columns blank. Else, add in the elective/minor course code in the respective columns.</p>
+            <figure>
+              <img src="./assets/screenshots/students-mock-format.png" alt="mock-student-data">
+              <figcaption>A sample student csv file.</figcaption>
+            </figure>
+            <p class="text-[#ded4d4]">After uploading the student data, they can be viewed via the student tab.</p>
+            <figure>
+              <img src="./assets/screenshots/students.png" alt="mock-student-data">
+              <figcaption>Student details can be viewed by clicking on it.</figcaption>
+            </figure>
+            <div class="w-fit h-fit p-2 bg-[#ea0707d0] rounded-xl border">
+              <h2 class="text-2xl m-3">Something for your consideration.</h2>
+              <ol class="list-decimal m-8 text-wrap">
+                <li>Ensure that each student has a unique Registration No. Students with duplicate Registration No will not be inserted into the database.</li>
+                <li>For updations, you can upload the same .csv file with the changes in it without having to delete the entire students list. The system will update the changes for the required rows and keep everything else the same.</li>
+                <li>You can delete individual branch data by clicking on the delete button beside each branch in the students tab.</li>
+                <li>You can delete the entire students list by clicking on the delete button on the bottom right corner.</li>
+                <li>In the .csv file, the student semesters have to be specified by just typing in the semester digits (eg. 1,2.. etc) instead of inputs like S8. Ignoring this instruction will lead to an error.</li>
+                <li>The student tab is strictly for uploading student data for internal examinations. For university examinations, please refer <span class="text-green-400 cursor-pointer">here</span>.</li>
+              </ol>
+            </div>
+          </div>
+          </div>
+
+          <div class="flex flex-col gap-3 w-[90%] mt-10" id="course">
+            <h2 class="text-2xl">A Beginners Guide for Course Data.</h2>
+            
+           <div class="flex flex-col gap-3 w-full">
+            <p class="text-[#ded4d4]">We require course data for each branch. Course data can be uploaded by clicking on the <span class="text-blue-400">Upload CSV button</span> on the courses tab.</p>
+            <p class="text-[#ded4d4]">A mock csv file containing all the different headers required can be received by clicking on the <span class="text-blue-400">Mock Format</span> button.</p>
+            <p class="text-[#ded4d4]">If a course is an elective/minor, it has to be specified by placing a 1 under the is_elective column of the respective course.</p>
+            <figure>
+              <img src="./assets/screenshots/course-mock-format.png" alt="mock-course-data">
+              <figcaption>A sample course csv file.</figcaption>
+            </figure>
+            <p class="text-[#ded4d4]">After uploading the course data, they can be viewed via the courses tab.</p>
+            <figure>
+              <img src="./assets/screenshots/courses.png" alt="courses-tab">
+              <figcaption>Course details can be viewed by clicking on it.</figcaption>
+            </figure>
+            <div class="w-fit h-fit p-2 bg-[#ea0707d0] rounded-xl border">
+              <h2 class="text-2xl m-3">Something for your consideration.</h2>
+              <ol class="list-decimal m-8 text-wrap">
+                <li>Ensure that each the branch names in the .csv file to be uploaded are the same as the branches in the student data. Any variations in naming (eg. AI in student data and CSE-AI in course data) will lead to irregularities in the seating allocation. It will be best to maintain a consistent naming convention for all data uploaded to the system.</li>
+                <li>For updations, you can upload the same .csv file with the changes in it without having to delete the entire course list. The system will update the changes for the required rows and keep everything else the same.</li>
+                <li>You can delete individual branch data by clicking on the delete button beside each branch in the course tab.</li>
+                <li>You can delete the entire course list by clicking on the delete button on the bottom right corner.</li>
+                <li>The courses tab is strictly for uploading course data for internal examinations.</li>
+              </ol>
+            </div>
+          </div>
+          </div>
+         
+          
+          <div class="flex flex-col gap-3 w-[90%] mt-10" id="room">
+            <h2 class="text-2xl">A Beginners Guide for Room Data.</h2>
+            
+           <div class="flex flex-col gap-3 w-full">
+            <p class="text-[#ded4d4]">Exam hall data can be uploaded by clicking on the <span class="text-blue-400">Upload CSV button</span> on the Rooms tab.</p>
+            <p class="text-[#ded4d4]">A mock csv file containing all the different headers required can be received by clicking on the <span class="text-blue-400">Mock Format</span> button.</p>
+            <p class="text-[#ded4d4]">Each hall can be either a <span class="text-blue-500 italic">Drawing</span> or <span class="text-blue-500 italic">Normal</span> hall type. In drawing rooms, each desk seats a single student whereas normal rooms seat 2 per desk (except during university exams.).</p>
+            <figure>
+              <img src="./assets/screenshots/mock-room-data.png" alt="mock-room-data">
+              <figcaption>A sample room csv file.</figcaption>
+            </figure>
+            <p class="text-[#ded4d4]">After uploading the room data, they can be viewed via the Rooms tab.</p>
+            <figure>
+              <img src="./assets/screenshots/rooms.png" alt="rooms-tab">
+              <figcaption>Room details can be viewed by clicking on it.</figcaption>
+            </figure>
+            <div class="w-fit h-fit p-2 bg-[#ea0707d0] rounded-xl border">
+              <h2 class="text-2xl m-3">Something for your consideration.</h2>
+              <ol class="list-decimal m-8 text-wrap">
+                <li>Ensure that the entire capacity of each room is mentioned in the .csv file. If a normal room has a capacity of 70, input 70 instead of 35.</li>
+                <li>You can delete individual room data by clicking on the delete button beside each room in the Rooms tab.</li>
+                <li>You can delete the entire room list by clicking on the delete button on the bottom right corner.</li> 
+              </ol>
+            </div>
+          </div>
+          </div>
+
+          <div class="flex flex-col gap-3 w-[90%] mt-10" id="exam">
+            <h2 class="text-2xl">A Beginners Guide for Examination Data.</h2>
+            
+           <div class="flex flex-col gap-3 w-full">
+            <p class="text-[#ded4d4]">Examination data can be uploaded by clicking on the <span class="text-blue-400">Upload CSV button</span> on the Exams tab.</p>
+            <p class="text-[#ded4d4]">A mock csv file containing all the different headers required can be received by clicking on the <span class="text-blue-400">Mock Format</span> button.</p>
+            <p class="text-[#ded4d4]">Each examination can either be an <span class="text-blue-500 italic">Internal</span> or <span class="text-blue-500 italic">University</span> exam type.</p>
+            <p>In Intenal Exams, the exam timetable is to be uploaded. Exam timetables can be converted from their excel format to the required format by clicking on the <span class="text-blue-500 italic">Convert CSV</span> option.</p>
+            <p>For University Exams, appearing list is uploaded instead of the exam time table.</p>
+            <figure>
+              <img src="./assets/screenshots/exam-timetable.png" alt="mock-exam-data">
+              <figcaption>A sample exam time table csv file for internal exams.</figcaption>
+            </figure>
+            <figure>
+              <img src="./assets/screenshots/appearing-list.png" alt="rooms-tab">
+              <figcaption>A sample csv file for appearing lists.</figcaption>
+            </figure>
+            <div class="w-fit h-fit p-2 bg-[#ea0707d0] rounded-xl border">
+              <h2 class="text-2xl m-3">Something for your consideration.</h2>
+              <ol class="list-decimal m-8 text-wrap">
+                <li>For internal exams having more than a single semester, all the exam data should be uploaded in a single file instead of different files.</li>
+                <li>You can delete individual exam data by clicking on the delete button beside each exam in the Exams tab.</li>
+                <li>You can delete the entire exam list by clicking on the delete button on the bottom right corner.</li> 
+              </ol>
+            </div>
+          </div>
+          </div>
+
+          <div class="flex flex-col gap-3 w-[90%] mt-10" id="faculty">
+            <h2 class="text-2xl">A Beginners Guide for Faculty Data.</h2>
+            
+           <div class="flex flex-col gap-3 w-full">
+            <p class="text-[#ded4d4]">Faculty list can be uploaded by clicking on the <span class="text-blue-400">Upload Faculty</span> button on the Faculty tab.</p>
+            <p class="text-[#ded4d4]">Faculty timetables can be uploaded by clicking on the <span class="text-blue-400">Upload faculty timetable</span> button.</p>
+            <p class="text-[#ded4d4]">Faculty timetables can be converted from their pdf to csv by clicking on the <span class="text-blue-400">Convert CSV</span> button.</p>
+            <figure>
+              <img src="./assets/screenshots/faculty-timetable.png" alt="mock-exam-data">
+              <figcaption>A sample faculty time table csv file.</figcaption>
+            </figure>
+            <figure>
+              <img src="./assets/screenshots/faculty-list.png" alt="rooms-tab">
+              <figcaption>A sample csv file for faculty lists.</figcaption>
+            </figure>
+            <div class="w-fit h-fit p-2 bg-[#ea0707d0] rounded-xl border">
+              <h2 class="text-2xl m-3">Something for your consideration.</h2>
+              <ol class="list-decimal m-8 text-wrap">
+                <li>Please upload faculty timetables before uploading faculty list.</li>
+                <li>The convert option for .pdf timetables is strictly applicable to only MITS style .pdf timetables.</li>
+                <li>You can delete the entire Faculty data by clicking on the delete button on the bottom right corner.</li> 
+              </ol>
+            </div>
+          </div>
+          </div>
+           <p class="text-[#f0f0f0] text-sm font-['Poppins'] tracking-widest mt-10" id="seating">GENERATING SEATING PLANS</p>
+            <p class="text-[#ded4d4]">The Desks application provides a flexible and efficient way to generate and download seating plans for each exam.</p>
+            <p class="text-[#ded4d4]">Each section below details the how's and why's of seating plan generation.</p>
+            <p class="text-[#f0f0f0] text-sm font-['Poppins'] tracking-widest mt-10">STEP 1. SELECT EXAM</p>
+            <p class="text-[#ded4d4]">On the seating plan tab, the first step involves selecting your exam. Please check if all the necessary timetables and appearing lists are uploaded in the exams tab before this step.</p>
+            </div>
+            <figure>
+              <img src="./assets/screenshots/step 1.png" alt="mock-exam-data">
+              <figcaption>Selecting your exam.</figcaption>
+            </figure>
+            <p class="text-[#f0f0f0] text-sm font-['Poppins'] tracking-widest mt-10">STEP 2. SELECT THE EXAM HALLS</p>
+            <p class="text-[#ded4d4]">The second step involves selecting your exam halls. You can select the entire exam halls by clicking on the select all option.</p>
+            <p class="text-[#ded4d4]">By default, drawing rooms if selected will always be the first rooms to be filled. Every other room will be filled in selection order.</p>
+            <p class="text-[#ded4d4]">You can check if each exam date has it's required capacity filled by hovering over the red checklist on the top right corner of the seating plan tab.</p>
+            </div>
+            <figure>
+              <img src="./assets/screenshots/unfilled.png" alt="mock-exam-data">
+              <figcaption>Check capacity by hovering over the red checklist.</figcaption>
+            </figure>
+            
+            <figure>
+              <img src="./assets/screenshots/filled.png" alt="mock-exam-data">
+              <figcaption>If capacity is filled, it will be marked with a green tick.</figcaption>
+            </figure>
+
+            <p class="text-[#f0f0f0] text-sm font-['Poppins'] tracking-widest mt-10">STEP 3. CREATE GROUPS</p>
+            <p class="text-[#ded4d4]">The third step involves grouping all the various semesters. This step is applicable only for Internal Examinations.</p>
+            <p class="text-[#ded4d4]">By default, if only a single semester is available, it can be grouped by itself. If there are multiple semesters, they need to be grouped in groups of 2.</p>
+            <p class="text-[#ded4d4]">Grouping decides which all semesters sit together. In a 3 semester exam slot, the lone semester (semester which isn't grouped), will be seated in the drawing rooms first. Please keep this in mind while generating seating plan.</p>
+            <p class="text-[#ded4d4]">It isn't necessary to create grouping for all the slots. Create groups only for the slots which you require. Grouped slots will be marked in green.</p>
+            
+            </div>      
+            <figure>
+              <img src="./assets/screenshots/groups.png" alt="mock-exam-data">
+              <figcaption>Grouping semesters.</figcaption>
+            </figure>
+
+            <p class="text-[#f0f0f0] text-sm font-['Poppins'] tracking-widest mt-10">STEP 4. CREATE SHUFFLE TYPES</p>
+            <p class="text-[#ded4d4]">The fourth step involves creating shuffle types. Shuffle types are used to create the order in which branches are to be filled. They also ensure that seating plans are different for each slot and that students aren't seated in the same room for each exam date.</p>
+            <p class="text-[#ded4d4]">By default, if only a single semester is available, shuffling is provided in Side A and Side B slots. Side A branches will be filled in the drawing rooms.</p>
+            <p class="text-[#ded4d4]">Please ensure that branches having similar rooms are placed adjacent to each other in the shuffle slot. Otherwise, they will be seated next to each other. Also ensure that allied branches are placed together for best results.</p>
+            </div>      
+            <figure>
+              <img src="./assets/screenshots/shuffles.png" alt="mock-exam-data">
+              <figcaption>Shuffle Types.</figcaption>
+            </figure>
+             <p class="text-[#f0f0f0] text-sm font-['Poppins'] tracking-widest mt-10">VIEWING AND EXPORTING SEATING PLANS</p>
+            <p class="text-[#ded4d4]">This module will help you understand the caveats regarding the ways to view and export the generated seating plans.</p>
+            <div class="flex flex-col gap-3 w-[90%] mt-4" id="reports">
+            <h2 class="text-2xl">A Beginners Guide for viewing and exporting seating data.</h2>
+            
+           <div class="flex flex-col gap-3 w-full">
+            <p class="text-[#ded4d4]">Seating reports for the seating plan generated via the seating plan tab can be viewed in the <span class="text-blue-400">Overview</span> tab.</p>
+            <p class="text-[#ded4d4]">On clicking on the <span class="text-blue-400">view</span> button on the required seating plan, you will be choose the various slots that you have generated.</p>
+            <p class="text-[#ded4d4]">On clicking a slot, you can now export the seating data. By clicking on the <span class="text-blue-400">batch download</span> button in the toolbar in the middle right corner, all the necessary data of the slot will be downloaded in .pdf format into a folder in the reports folder in the exam allocation folder.</p>
+            <p class="text-[#ded4d4]">By clicking on the respective room in the section below, you can view seating arrangement for each hall/room. You can now download individual room reports in either pdf or xls format by clicking on the respective buttons on the toolbar. Pdf files will be stored in the reports folder.</p>
+            <p class="text-[#ded4d4]">By clicking on the <span class="text-blue-400">View Semester Wise Reports</span> button in the toolbar in the middle right corner, you will be able to view the semester wise report for each slot. These can also be download in pdf or xls by clicking on the respective buttons on the top right corner.</p>
+            
+            <figure>
+              <img src="./assets/screenshots/Menubar.png" alt="mock-exam-data">
+              <figcaption>Toolbar containing various buttons for downloading various reports. Hovering over each will provide a short description on what each one does.</figcaption>
+            </figure>
+            <figure>
+              <img src="./assets/screenshots/roomReport.png" alt="rooms-tab">
+              <figcaption>Individual room report.</figcaption>
+            </figure>
+            <figure>
+              <img src="./assets/screenshots/semesterwise.png" alt="rooms-tab">
+              <figcaption>Semester wise breakdown. The top right contains buttons for downloading the report in xls or pdf format.</figcaption>
+            </figure>
+
+            <div class="w-fit h-fit p-2 mt-4 bg-[#ea0707d0] rounded-xl border">
+              <h2 class="text-2xl m-3">Something for your consideration.</h2>
+              <ol class="list-decimal m-8 text-wrap">
+                <li>Wkhtmltopdf is necessary for exporting the report in pdf. Ensure it is installed by clicking the link in the <a href="#getting-started"><span class="text-blue-400">requirements</span></a> guide</li>
+                <li>Wkhtmltopdf must be installed in the C: directory. If not it must be updated in the following php files <span class="text-blue-400">generatePDFs.php</span>, <span class="text-blue-400">generateReports.php</span>, <span class="text-blue-400">generateRoomCount.php</span></li>
+              </ol>
+            </div>
+            </div>
+             <p class="text-[#f0f0f0] text-sm font-['Poppins'] tracking-widest mt-10">CREATING AND EXPORTING INVIGILATION DUTIES</p>
+            <p class="text-[#ded4d4]">This module will help you understand the caveats regarding the ways to view and export the generated seating plans.</p>
+            <div class="flex flex-col gap-3 w-[90%] mt-4">
+            <h2 class="text-2xl">A Beginners Guide for creating and exporting invigilation duties.</h2>
+            
+           <div class="flex flex-col gap-3 w-full" id="invigilation">
+            <p class="text-[#ded4d4]">Invigilation plans are to be created in the <span class="text-blue-400">Invigilation</span> tab.</p>
+            <p class="text-[#ded4d4]">On clicking on the respective exam name, you can create faculty allocation for all exam slots under that exam. <span class="text-blue-400">The exam should have a seating plan generated before allocation of faculty.</span></p>
+            <p class="text-[#ded4d4]">On clicking a slot, you can now select the ratio of associate/assistant duties by clicking on the max duty counter on the top right. By clicking on the <span class="text-blue-400">Allocate faculty</span> button, the duties will be allocated for each room. If a room has student capacity of less than 35, only a single faculty will be allocated to it. Else, 2 will be allocated.</p>
+            <p class="text-[#ded4d4]">You can also download the faculty allocation by clicking on the download allocation button as well. The Report will be in .xls format.</p>
+            <p class="text-[#ded4d4]">By clicking on the <span class="text-blue-400">Reset duties</span> button, we can reset all faculty duties to 0.</p>
+
+
+            <p class="text-[#f0f0f0] text-sm font-['Poppins'] tracking-widest mt-10" id="about">ABOUT</p>
+            <p class="text-[#ded4d4]">Desks was created as a part of the final year projects of Alan MJ Mandapam, Midhun Joseph, Raphel Johnson and  Zacharia Jospeh of CSE-A MITS 22-26 Batch.</p>
+            <p class="text-[#ded4d4]">A big thank you to our project guide Ms.Neethu Krishna and the exam cell of MITS.</p>
+            <p class="text-[#ded4d4]">For any queries, contact via <a href="marsmainproject@gmail.com"><span class="text-blue-400">marsmainproject@gmail.com</span></a></p>
+            <figure>
+              <img src="./assets/screenshots/img.jpeg" alt="mock-exam-data">
+              <figcaption>L-R (Midhun Joseph, Alan MJ Mandapam, Ms.Neethu Krishna (project guide), Zacharia Jospeh, Raphel Johnson).</figcaption>
+            </figure>
+            
+        
+          </section>
+        
+      </main>
+      <script src="./scripts/app.js" type="module"></script>
   </body>
 </html>
