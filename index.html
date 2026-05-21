@@ -36,7 +36,7 @@
           <a href="#invigilation" class="drawer-text p-1 m-2 rounded-md hover:bg-[#565353]">Faculty Invigilation</a>
 
         </div>
-        <section class="p-2 bg-[#0b0b0d] w-full mt-3 overflow-y-auto scroll-mt-30">
+        <section class="p-2 bg-[#0b0b0d] w-full mt-3 overflow-y-auto ">
           <div class="flex flex-col gap-3 w-[90%]">
             <p class="text-[#f0f0f0] text-sm font-['Poppins'] tracking-widest">INSTALLATION</p>
             <h2 class="text-2xl" id="getting-started">Getting Started</h2>
@@ -54,8 +54,8 @@
           </div>
           <div class="flex flex-col gap-3 w-[90%] mt-10" id="installation">
             <p class="text-[#f0f0f0] text-md font-['Poppins'] font-bold">Installation</p>
-            <div class="w-fit h-fit p-2 bg-[#131313] rounded-xl border">
-              <ol class="list-decimal m-8 text-wrap">
+            <div class="w-full h-fit p-2 bg-[#131313] rounded-xl border">
+              <ol class="list-decimal m-8 text-wrap wrap-break-word">
                 <li>Download or clone the <span class="text-blue-400 cursor-pointer"><a href="https://github.com/Wintermute84/final-year-project" target="_blank">github repository</span></a>.</li>
                   <li>Copy and paste the exam allocation folder to the www folder inside the laragon installation folder/root directory (usually C:\laragon\www).</li>
                   <li>Inside the exam allocation folder, install all the required dependencies by typing in <span class="text-green-400">npm install</span> and <span class="text-green-400">pip install -r requirements.txt</span> inside a cmd prompt.</li>
@@ -239,7 +239,12 @@
             <p class="text-[#f0f0f0] text-sm font-['Poppins'] tracking-widest mt-10">STEP 3. CREATE GROUPS</p>
             <p class="text-[#ded4d4]">The third step involves grouping all the various semesters. This step is applicable only for Internal Examinations.</p>
             <p class="text-[#ded4d4]">By default, if only a single semester is available, it can be grouped by itself. If there are multiple semesters, they need to be grouped in groups of 2.</p>
-            <p class="text-[#ded4d4]">Grouping decides which all semesters sit together. In a 3 semester exam slot, the lone semester (semester which isn't grouped), will be seated in the drawing rooms first. Please keep this in mind while generating seating plan.</p>
+            <p class="text-[#ded4d4]">Grouping decides which all semesters sit together. In a 3 semester exam slot, the lone semester (semester which isn't grouped), will be seated in the drawing rooms first. For every other grouping combination, the first semester of the first group of semesters will be seated in the drawing rooms first. Please keep this in mind while generating seating plan.</p>
+            <figure>
+              <img src="./assets/screenshots/grouping.png" alt="mock-exam-data">
+              <figcaption>In this case, students in S4 will be allocated to drawing halls first if they are available.</figcaption>
+            </figure>
+
             <p class="text-[#ded4d4]">It isn't necessary to create grouping for all the slots. Create groups only for the slots which you require. Grouped slots will be marked in green.</p>
             
             </div>      
@@ -304,12 +309,12 @@
 
 
             <p class="text-[#f0f0f0] text-sm font-['Poppins'] tracking-widest mt-10" id="about">ABOUT</p>
-            <p class="text-[#ded4d4]">Desks was created as a part of the final year projects of Alan MJ Mandapam, Midhun Joseph, Raphel Johnson and  Zacharia Jospeh of CSE-A MITS 22-26 Batch.</p>
+            <p class="text-[#ded4d4]">Desks was created as a part of the final year projects of Alan MJ, Midhun Joseph, Raphel Johnson and  Zacharia Joseph of CSE-A MITS 22-26 Batch.</p>
             <p class="text-[#ded4d4]">A big thank you to our project guide Ms.Neethu Krishna and the exam cell of MITS.</p>
             <p class="text-[#ded4d4]">For any queries, contact via <a href="marsmainproject@gmail.com"><span class="text-blue-400">marsmainproject@gmail.com</span></a></p>
             <figure>
               <img src="./assets/screenshots/img.jpeg" alt="mock-exam-data">
-              <figcaption>L-R (Midhun Joseph, Alan MJ Mandapam, Ms.Neethu Krishna (project guide), Zacharia Jospeh, Raphel Johnson).</figcaption>
+              <figcaption>L-R (Midhun Joseph, Alan MJ, Ms.Neethu Krishna (project guide), Zacharia Joseph, Raphel Johnson).</figcaption>
             </figure>
             
         
